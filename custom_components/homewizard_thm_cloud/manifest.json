@@ -1,0 +1,13 @@
+{
+  "domain": "homewizard_thm_cloud",
+  "name": "HomeWizard Cloud Temperature Humidity Meter",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/antecransberg/homewizard-thm-cloud",
+  "integration_type": "hub",
+  "iot_class": "cloud_push",
+  "issue_tracker": "https://github.com/antecransberg/homewizard-thm-cloud/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

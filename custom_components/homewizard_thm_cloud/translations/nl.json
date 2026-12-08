@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HomeWizard-account",
+        "description": "Log in met het account dat je in de HomeWizard-app gebruikt. Dit gebruikt de onofficiële cloudverbinding van HomeWizard, omdat de Temperature Humidity Meter nog geen lokale API heeft.",
+        "data": {
+          "email": "E-mail",
+          "password": "Wachtwoord"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Opnieuw inloggen",
+        "description": "De HomeWizard-cloud accepteert het wachtwoord van {email} niet meer.",
+        "data": {
+          "password": "Wachtwoord"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "E-mail of wachtwoord klopt niet.",
+      "cannot_connect": "Kan de HomeWizard-cloud niet bereiken.",
+      "no_devices": "Geen Temperature Humidity Meter gevonden in dit HomeWizard-account.",
+      "unknown": "Onverwachte fout, zie het logboek."
+    },
+    "abort": {
+      "already_configured": "Dit HomeWizard-account is al ingesteld.",
+      "reauth_successful": "Opnieuw ingelogd."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery_level": {
+        "name": "Batterijniveau"
+      },
+      "last_update": {
+        "name": "Laatste update"
+      }
+    }
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "HomeWizard account",
+        "description": "Sign in with the account you use in the HomeWizard app. This uses the unofficial HomeWizard cloud connection, because the Temperature Humidity Meter has no local API yet.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in again",
+        "description": "The HomeWizard cloud no longer accepts the password for {email}.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email or password is not correct.",
+      "cannot_connect": "Could not reach the HomeWizard cloud.",
+      "no_devices": "No Temperature Humidity Meter found in this HomeWizard account.",
+      "unknown": "Unexpected error, see the log."
+    },
+    "abort": {
+      "already_configured": "This HomeWizard account is already set up.",
+      "reauth_successful": "Signed in again."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "battery_level": {
+        "name": "Battery level"
+      },
+      "last_update": {
+        "name": "Last update"
+      }
+    }
+  }
+}
